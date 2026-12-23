@@ -16,3 +16,6 @@ Install Node.js, then:
 cd browser
 npm install
 npm start
+5. Tap **Commit changes**.
+
+Tell me **DONE** when saved.
